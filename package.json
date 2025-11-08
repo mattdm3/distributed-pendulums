@@ -8,7 +8,7 @@
     "shared"
   ],
   "scripts": {
-    "start:broker": "ts-node --project services/mqtt-broker/tsconfig.json services/mqtt-broker/index.ts",
+    "start:broker": "ts-node services/mqtt-broker/index.ts",
     "dev:pendulum": "ts-node-dev --project services/pendulum/tsconfig.json services/pendulum/src/index.ts",
     "dev:ui-server": "ts-node services/ui/server/src/index.ts",
     "dev:ui-client": "npm run dev --prefix services/ui/client",
