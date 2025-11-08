@@ -1,0 +1,28 @@
+{
+  "name": "vention-pendulum",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "services/*",
+    "services/ui/*",
+    "shared"
+  ],
+  "scripts": {
+    "start:broker": "ts-node --project services/mqtt-broker/tsconfig.json services/mqtt-broker/index.ts",
+    "dev:pendulum": "ts-node-dev --project services/pendulum/tsconfig.json services/pendulum/src/index.ts",
+    "dev:ui-server": "ts-node services/ui/server/src/index.ts",
+    "dev:ui-client": "npm run dev --prefix services/ui/client",
+    "start:all:servers": "bash run-all.sh",
+    "start:all:clients": "npm run dev:ui-server & npm run dev:ui-client"
+  },
+  "devDependencies": {
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "cors": "^2.8.5",
+    "mqtt": "^5.14.1",
+    "node-fetch": "^3.3.2"
+  }
+}
