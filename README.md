@@ -16,7 +16,7 @@ A distributed pendulum simulation system with 5 independent pendulum nodes, coll
 npm install
 
 # Install UI client dependencies
-cd services/ui/client && npm install && cd ../../.
+cd services/ui/client && npm install && cd ../../..
 ```
 
 ### Running the System
